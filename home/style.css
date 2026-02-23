@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+:root {
+    --cor_fundo_linear: #523BFF;
+    --cor_fundo: #221C2D;
+}
+
+header{
+    background-color: #221C2D;
+    height: 150px;
+}
+
+.container_header{
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    max-width: 1440px;
+    margin: 0 auto;
+    height: 100%;
+    align-items: center;
+}
+
+header nav{
+    display: flex;
+    width: 80%;
+    max-width: 337px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header a{
+    color: white;
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 24px;
+    text-transform: capitalize;
+}
+
+.a_login{
+    border: 1px solid #FF004C;
+    border-radius: 6px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+/** BANNER */
+
+.banner{
+    background-image: url(../img/Fundo\ Banner.png);
+    background-size: cover;
+    background: linear-gradient(180deg, #221C2D 0%, #523bff 300%, #221C2D 100%);
+}
+
+.container_banner{
+    display: flex;
+    width: 90%;
+    max-width: 1440px;
+    justify-content: space-between;
+    margin: 0 auto;
+}
+
+.texto_banner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    color: #D6D2E6;
+}
+
+.texto_banner span {
+    font-size: 64px;
+    font-weight: 600;
+    font-family: "Orbitron", sans-serif;
+    padding: 15px 0px;
+}
+
+.texto_banner p {
+    font-size: 36px;
+    font-weight: 500;
+    font-family: "Exo 2", sans-serif;
+}
+
+.container_banner img {
+   
+}
+
